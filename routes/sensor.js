@@ -4,11 +4,11 @@ const router = express.Router();
 
 router.get('/', (req, res) => {
     res.json({
-        soilMoisture: "45%"
+        soilMoisture: "40%",
+        temperature: "27°C",
+        humidity: "60%",
+        status: "Optimal"
     });
 });
-//temp add 
-res.json({ temperature: "28°C" });
-
 
 module.exports = router;
